@@ -18,5 +18,13 @@ print(p.get_age())
 #print(p.get_age())
 
 
+#2 Наследование
+class Animal:
+    def init(self, name):
+        self.name = name
+
+    def speak(self):
+        return "i am animal"
+
 
 
