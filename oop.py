@@ -20,7 +20,7 @@ print(p.get_age())
 
 #2 Наследование
 class Animal:
-    def init(self, name):
+    def __init__(self, name):
         self.name = name
 
     def speak(self):
@@ -37,3 +37,8 @@ class Cat(Animal):
 
     def speak(self):
         return "Meow"
+
+dog = Dog("Buddy")
+cat = Cat("Kitty")
+print(f"dog {dog.name} says {dog.speak()}\n"
+      f"cat {cat.name} says {cat.speak()}")
