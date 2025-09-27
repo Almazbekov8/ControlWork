@@ -11,5 +11,12 @@ class Person:
         self.__age = age
 
 
+p = Person()
+p.set_age(25)
+print(p.get_age())
+#p.set_age(-5)
+#print(p.get_age())
+
+
 
 
