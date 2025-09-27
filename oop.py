@@ -52,3 +52,7 @@ class Vehiclе:
 class Car(Vehiclе):
     def move(self):
         return "Car is driving"
+
+class Bicycle(Vehiclе):
+    def move(self):
+        return "Bicycle is pedaling"
