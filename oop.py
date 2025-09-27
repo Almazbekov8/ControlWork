@@ -1,3 +1,4 @@
+from abc import ABC, abstractmethod
 # 1 Инкапсуляция
 class Person:
     __age = 0
@@ -56,3 +57,10 @@ class Car(Vehiclе):
 class Bicycle(Vehiclе):
     def move(self):
         return "Bicycle is pedaling"
+
+#4 Абстракция
+class Shape(ABC):
+
+    @abstractmethod
+    def area(self):
+        pass
