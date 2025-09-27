@@ -42,3 +42,9 @@ dog = Dog("Buddy")
 cat = Cat("Kitty")
 print(f"dog {dog.name} says {dog.speak()}\n"
       f"cat {cat.name} says {cat.speak()}")
+
+#3 Полиморфизм
+
+class Vehiclе:
+    def move(self):
+        return "Vehicle is moving"
