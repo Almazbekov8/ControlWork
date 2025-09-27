@@ -48,3 +48,7 @@ print(f"dog {dog.name} says {dog.speak()}\n"
 class Vehiclе:
     def move(self):
         return "Vehicle is moving"
+
+class Car(Vehiclе):
+    def move(self):
+        return "Car is driving"
